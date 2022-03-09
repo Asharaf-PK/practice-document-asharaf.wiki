@@ -4,3 +4,5 @@ Here is my documentation.
 | Precautions | Trouble Shooter |
 | --- | --- |
  |Switch the power off | Restart the machine |
+
+![This is a macaw feeding off a bowl.](https://github.com/Asharaf-PK/practice-document-asharaf/blob/main/Macaw.jpg)
